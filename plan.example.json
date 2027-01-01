@@ -1,0 +1,31 @@
+{
+  "project": "zero-ping-demo",
+  "style": "ZERO PING",
+  "format": "9:16",
+  "resolution": { "width": 2160, "height": 3840 },
+  "fps": 60,
+  "audioMaster": {
+    "targetLUFS": -14,
+    "voicePeakDb": -1,
+    "bgmDuckDb": -20
+  },
+  "palette": {
+    "background": "#0A0A0F",
+    "primaryAccent": "#00F0FF",
+    "highlightAccent": "#FFB800",
+    "text": "#F4F4F9"
+  },
+  "scenes": [
+    {
+      "id": "hook-01",
+      "start": 0.0,
+      "end": 2.8,
+      "text": "৪কে কোয়ালিটি এডিটিং এখন একদম সহজ!",
+      "captionStyle": "karaoke-highlight",
+      "fonts": { "bn": "BalooDa2-ExtraBold", "en": "Inter" },
+      "camera": { "type": "punch-in", "from": 1.0, "to": 1.08 },
+      "transition": { "type": "whip-slide", "durationSec": 0.25 },
+      "sfx": ["whoosh_soft", "digital_pop"]
+    }
+  ]
+}
